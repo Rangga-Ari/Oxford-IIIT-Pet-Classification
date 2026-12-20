@@ -1,0 +1,10 @@
+{
+  "model": "baseline",
+  "jumlah_test": 3669,
+  "accuracy": 0.9179612973562279,
+  "precision_macro": 0.9190459270496155,
+  "recall_macro": 0.917367645078588,
+  "f1_macro": 0.9167169733926233,
+  "top3_accuracy": 0.9899155083128918,
+  "test_loss": 0.2567395404441468
+}

@@ -1,0 +1,10 @@
+.venv/
+Dataset/
+__pycache__/
+.ipynb_checkpoints/
+*.pth
+*.zip
+hasil_uji_cepat/
+demo/
+.env
+.env.*

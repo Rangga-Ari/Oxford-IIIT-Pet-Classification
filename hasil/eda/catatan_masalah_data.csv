@@ -1,0 +1,11 @@
+temuan,nilai
+File hilang,0
+File rusak / tidak bisa dibuka,0
+Gambar duplikat (isi byte sama),0
+Gambar bukan RGB (dikonversi saat dibaca),3
+Gambar di folder tanpa anotasi (diabaikan),41
+Lebar min / max (piksel),114 / 3264
+Tinggi min / max (piksel),103 / 2606
+Rasio lebar/tinggi min / max,0.42 / 2.56
+Jumlah per kelas di train min / max,79 / 85
+Near-duplicate (gambar mirip),"tidak diperiksa, hanya duplikat persis"

@@ -1,0 +1,11 @@
+{
+  "lr_head": 0.001,
+  "lr_backbone": 0.0001,
+  "rotation": 0,
+  "unfreeze_from": 6,
+  "epochs": 10,
+  "seed": 42,
+  "batch_size": 32,
+  "parameter_total": 4054945,
+  "parameter_dilatih": 3203137
+}
