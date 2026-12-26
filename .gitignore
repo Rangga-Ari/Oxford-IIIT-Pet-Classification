@@ -1,10 +1,24 @@
+# Python environment
 .venv/
-Dataset/
 __pycache__/
 .ipynb_checkpoints/
+
+# Dataset
+Dataset/
+
+# Bobot model
 *.pth
+*.pt
+*.ckpt
+
+# File arsip
 *.zip
+
+# Hasil uji cepat
 hasil_uji_cepat/
+hasil_revisi_uji_cepat/
+
+# File tambahan dan konfigurasi rahasia
 demo/
 .env
 .env.*

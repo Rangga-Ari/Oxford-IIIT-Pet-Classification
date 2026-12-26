@@ -1,0 +1,12 @@
+{
+  "model": "baseline",
+  "split": "split_80_10_10",
+  "test_protocol": "common_test",
+  "jumlah_test": 735,
+  "accuracy": 0.9319727891156463,
+  "precision_macro": 0.9327457563912671,
+  "recall_macro": 0.9317844159949423,
+  "f1_macro": 0.9309202387768115,
+  "top3_accuracy": 0.9891156462585035,
+  "test_loss": 0.21265770424151556
+}

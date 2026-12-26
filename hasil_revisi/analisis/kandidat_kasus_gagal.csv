@@ -1,0 +1,11 @@
+filename,y_true,y_pred,confidence,top2,top3,p_true,true_name,pred_name,jenis_kesalahan,dugaan_penyebab,bukti_visual
+staffordshire_bull_terrier_33.jpg,34,1,0.9666129946708679,2,8,0.0022779195569455624,staffordshire_bull_terrier,american_bulldog,,,
+staffordshire_bull_terrier_27.jpg,34,2,0.9660502076148987,34,14,0.022572088986635208,staffordshire_bull_terrier,american_pit_bull_terrier,,,
+Russian_Blue_74.jpg,27,33,0.9504473209381104,27,7,0.04110772907733917,Russian_Blue,Sphynx,,,
+beagle_135.jpg,4,3,0.9483330249786377,4,12,0.03273434191942215,beagle,basset_hound,,,
+boxer_59.jpg,8,1,0.9415892362594604,8,34,0.0514659509062767,boxer,american_bulldog,,,
+British_Shorthair_31.jpg,9,27,0.9185236096382141,0,9,0.01903548277914524,British_Shorthair,Russian_Blue,,,
+miniature_pinscher_38.jpg,21,34,0.9084717035293579,10,8,0.003041713498532772,miniature_pinscher,staffordshire_bull_terrier,,,
+miniature_pinscher_128.jpg,21,10,0.9018513560295105,21,0,0.09524962306022644,miniature_pinscher,chihuahua,,,
+Egyptian_Mau_165.jpg,11,5,0.8770490884780884,11,20,0.11225499957799911,Egyptian_Mau,Bengal,,,
+Sphynx_213.jpg,33,32,0.8764610886573792,0,33,0.030490640550851822,Sphynx,Siamese,,,

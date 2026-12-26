@@ -1,0 +1,21 @@
+{
+  "protocol": "integrated_v2",
+  "run": "split_70_15_15",
+  "epochs": 10,
+  "patience": null,
+  "rotation": 0,
+  "unfreeze_from": null,
+  "lr_head": 0.001,
+  "lr_backbone": 0,
+  "seed": 42,
+  "batch_size": 32,
+  "image_size": 224,
+  "pretrained": true,
+  "n_train": 5144,
+  "n_val": 1102,
+  "train_hash": "5296e181557cbbacce8aa5b700e00e78709e06e4df64433e543dc6711c11ce8c",
+  "val_hash": "00c7f2c2f56000842fe5bacfb62c8862ad2e303ab0fe6a65092a4a3569835d0b",
+  "common_val_hash": "45bc3d59e59543e24acba7971e8a036241c2ddc07bf4f61af3549cfbed15078e",
+  "parameter_total": 4054945,
+  "parameter_dilatih": 47397
+}

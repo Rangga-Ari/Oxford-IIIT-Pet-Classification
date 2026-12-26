@@ -1,0 +1,13 @@
+{
+  "model": "baseline",
+  "jumlah_parameter": 4054945,
+  "ukuran_berkas_mb": 16.494053,
+  "latensi_model_ms": 20.894516999833286,
+  "fps_model": 47.859445614750456,
+  "latensi_dengan_preprocessing_ms": 27.297817999497056,
+  "fps_dengan_preprocessing": 36.632964584144574,
+  "batch_saat_pengukuran": 1,
+  "ukuran_input": "224x224",
+  "perangkat": "13th Gen Intel(R) Core(TM) i7-13620H",
+  "thread_torch": 10
+}

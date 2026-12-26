@@ -1,0 +1,7 @@
+{
+  "run": "baseline",
+  "epoch": 8,
+  "val_acc": 0.9551020408163265,
+  "val_f1": 0.9552411696355605,
+  "kriteria": "val_acc tertinggi, seri -> val_loss terendah"
+}
